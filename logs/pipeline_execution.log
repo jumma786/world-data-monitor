@@ -943,3 +943,8 @@
 2026-11-30 05:53:43,987 [INFO] [who_gho] Data asset 'life_expectancy' shows no changes. Skipping.
 2026-11-30 05:53:52,239 [INFO] [who_gho] Data asset 'infant_mortality' shows no changes. Skipping.
 2026-11-30 05:53:52,777 [INFO] [kaggle] Data asset 'avocado_prices' shows no changes. Skipping.
+2026-12-01 13:57:58,795 [INFO] [world_bank] Data asset 'gdp_current_usd' shows no changes. Skipping.
+2026-12-01 13:58:00,349 [INFO] [world_bank] Data asset 'total_population' shows no changes. Skipping.
+2026-12-01 13:58:04,143 [INFO] [who_gho] Stored structural version: v_20261201_135804_9eea102ff84d6395f4decbe4007aa3f00ec97d7c0f05923ad0c97a3b0285fb58.csv
+2026-12-01 13:58:10,241 [INFO] [who_gho] Stored structural version: v_20261201_135810_0ec93075641ffb13124f4e0f887285234f3b6486570f1428c183ea4698c266cf.csv
+2026-12-01 13:58:11,044 [INFO] [kaggle] Data asset 'avocado_prices' shows no changes. Skipping.
