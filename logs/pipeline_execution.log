@@ -953,3 +953,8 @@
 2026-12-02 19:52:27,502 [INFO] [who_gho] Stored structural version: v_20261202_195227_80c55a0da5abbb33ddefc39618a39a908f8a3724ae69478b2514583690701430.csv
 2026-12-02 19:52:33,583 [INFO] [who_gho] Stored structural version: v_20261202_195233_f18ee92ebb10eedccf7ca9416e052a256e481dc951cdf9d0f6655fc71e7e1869.csv
 2026-12-02 19:52:34,230 [INFO] [kaggle] Data asset 'avocado_prices' shows no changes. Skipping.
+2026-12-03 23:28:04,424 [INFO] [world_bank] Data asset 'gdp_current_usd' shows no changes. Skipping.
+2026-12-03 23:28:05,675 [INFO] [world_bank] Data asset 'total_population' shows no changes. Skipping.
+2026-12-03 23:28:09,072 [INFO] [who_gho] Stored structural version: v_20261203_232809_dbf51a633a49150a8a0f03d33ee9227180ab28da14cba08c3d9712bf7a025e6f.csv
+2026-12-03 23:28:14,781 [INFO] [who_gho] Stored structural version: v_20261203_232814_95175a3ee49a516f10494027dd308900b2936a131cf1d2feb36c87c8c100f47f.csv
+2026-12-03 23:28:16,073 [INFO] [kaggle] Data asset 'avocado_prices' shows no changes. Skipping.
