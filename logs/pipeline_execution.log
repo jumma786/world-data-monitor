@@ -963,3 +963,8 @@
 2026-12-04 12:43:32,316 [INFO] [who_gho] Stored structural version: v_20261204_124332_9808e834fe43f1b6cdec4672cb9dee3f57702aed8604f70bfd27f482f1888fab.csv
 2026-12-04 12:43:39,482 [INFO] [who_gho] Stored structural version: v_20261204_124339_ef1d3bd24ba3af153f0097c400231496e8c50f35360301d2cfdddb19a541976e.csv
 2026-12-04 12:43:40,192 [INFO] [kaggle] Data asset 'avocado_prices' shows no changes. Skipping.
+2026-12-05 05:48:57,951 [ERROR] [world_bank] Ingestion error at 'gdp_current_usd': HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=30)
+2026-12-05 05:49:27,975 [ERROR] [world_bank] Ingestion error at 'total_population': HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=30)
+2026-12-05 05:49:28,198 [INFO] [who_gho] Stored structural version: v_20261205_054928_aa866ed0f7448805358c593ed8f9934df328d9865420b6e29688e0c99f69ccc0.csv
+2026-12-05 05:49:39,216 [INFO] [who_gho] Stored structural version: v_20261205_054939_7a92e2f13d4bf627557b44b27b17b3c7dd6254d7400a57f158c1f2705f44c694.csv
+2026-12-05 05:49:40,037 [INFO] [kaggle] Data asset 'avocado_prices' shows no changes. Skipping.
