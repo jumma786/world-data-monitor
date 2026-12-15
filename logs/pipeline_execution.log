@@ -1013,3 +1013,8 @@
 2026-12-14 12:09:15,102 [INFO] [who_gho] Data asset 'life_expectancy' shows no changes. Skipping.
 2026-12-14 12:09:21,343 [INFO] [who_gho] Data asset 'infant_mortality' shows no changes. Skipping.
 2026-12-14 12:09:22,683 [INFO] [kaggle] Data asset 'avocado_prices' shows no changes. Skipping.
+2026-12-15 18:02:55,503 [ERROR] [world_bank] Ingestion error at 'gdp_current_usd': HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=30)
+2026-12-15 18:03:25,552 [ERROR] [world_bank] Ingestion error at 'total_population': HTTPSConnectionPool(host='api.worldbank.org', port=443): Read timed out. (read timeout=30)
+2026-12-15 18:03:25,892 [INFO] [who_gho] Stored structural version: v_20261215_180325_4a882982b4d6f3aeebd927dc0ce1b04f1661b413a074ca1be019f6c185229967.csv
+2026-12-15 18:03:36,864 [INFO] [who_gho] Stored structural version: v_20261215_180336_bf6e4964a2aba2632ed83d42a8e04677da3fd16b7fb4a1730f89b4516d4ed64e.csv
+2026-12-15 18:03:37,678 [INFO] [kaggle] Data asset 'avocado_prices' shows no changes. Skipping.
